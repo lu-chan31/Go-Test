@@ -1,0 +1,18 @@
+# Goビルド成果物
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go作業ファイル
+go.work
+go.work.sum
+
+# IDE関連
+.vscode/
+.idea/
+
+# OS
+.DS_Store
